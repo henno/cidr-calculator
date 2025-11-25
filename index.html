@@ -555,7 +555,7 @@
                   Gateway
                 </span>
                             <span
-                                    v-if="index === displayedHostCombinations.length - 1"
+                                    v-if="index === displayedHostCombinations.length - 1 && hostRenderLimit > hostCombinations.length"
                                     class="badge bg-danger ms-2"
                                     data-bs-toggle="tooltip"
                                     data-bs-placement="top"
